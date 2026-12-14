@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 import { Phone, Mail, MapPin, Clock, ChevronDown, Menu, X } from "lucide-react";
-import buildingImg from "../imports/image-1.png";
 
 const NAV_LINKS = [
   { label: "Over ons", href: "#over-ons" },
@@ -20,20 +19,20 @@ const BRANDS = [
   {
     name: "Mercedes",
     desc: "Klasse en degelijkheid in elke generatie. Youngtimers van de ster.",
-    img: "https://images.unsplash.com/photo-1755287613949-4912c3cbc5f7?w=800&h=600&fit=crop&auto=format",
-    alt: "Mercedes-Benz embleem close-up",
+    img: "https://images.unsplash.com/photo-1565298749997-2ffb926f4449?w=800&h=600&fit=crop&auto=format",
+    alt: "Mercedes close-up",
   },
   {
     name: "Audi",
     desc: "Vooruitstrevend design, quattro-grip en rijplezier voor lange afstanden.",
-    img: "https://images.unsplash.com/photo-1526726538690-5cbf956ae2fd?w=800&h=600&fit=crop&auto=format",
-    alt: "Diverse voertuigen op een rij",
+    img: "https://images.unsplash.com/photo-1690533681357-9f4bf598019a?w=800&h=600&fit=crop&auto=format",
+    alt: "Auto's bij een evenement",
   },
   {
     name: "Volvo",
     desc: "Scandinavische degelijkheid, veiligheid en stijl in één pakket.",
-    img: "https://images.unsplash.com/photo-1755287614612-7b5c6df87e0b?w=800&h=600&fit=crop&auto=format",
-    alt: "Zwarte luxe auto op rode loper",
+    img: "https://images.unsplash.com/photo-1750670950981-f068553dc21e?w=800&h=600&fit=crop&auto=format",
+    alt: "Luxe auto's geparkeerd met berglandschap",
   },
 ];
 
@@ -277,10 +276,10 @@ export default function App() {
               style={{ border: "1px solid #c49a2a", opacity: 0.3 }}
             />
             <img
-              src={buildingImg}
-              alt="Passie Auto's - De Meente 18, Olst"
+              src="https://images.unsplash.com/photo-1574023240744-64c47c8c0676?w=900&h=700&fit=crop&auto=format"
+              alt="Rij auto's op het terrein van Passie Auto's"
               className="w-full h-80 md:h-96 object-cover relative z-10"
-              style={{ background: "#141414", objectPosition: "center top" }}
+              style={{ background: "#141414" }}
             />
           </div>
         </div>
