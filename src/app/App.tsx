@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
-import { Phone, Mail, MapPin, Clock, ChevronDown, Menu, X } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, ChevronDown, ExternalLink, Menu, X } from "lucide-react";
+import { INVENTORY } from "./inventory";
 
 const NAV_LINKS = [
   { label: "Over ons", href: "#over-ons" },
@@ -56,33 +57,6 @@ const STEPS = [
     num: "04",
     title: "Proefrit",
     desc: "Uitgebreide proefrit van ~500 km over meerdere dagen zodat u zeker weet wat u koopt.",
-  },
-];
-
-const INVENTORY = [
-  {
-    title: "BMW 530XD M Sport Touring",
-    year: "2011",
-    km: "117.812",
-    label: "Verkocht",
-    img: "https://images.unsplash.com/photo-1522932523034-a6af66247291?w=700&h=480&fit=crop&auto=format",
-    alt: "Grijze BMW touring",
-  },
-  {
-    title: "BMW 325i Touring LCI",
-    year: "2008",
-    km: "51.910",
-    label: "Verkocht",
-    img: "https://images.unsplash.com/photo-1521321989933-6eaf18dfc488?w=700&h=480&fit=crop&auto=format",
-    alt: "Klassieke groenblauw BMW",
-  },
-  {
-    title: "BMW 530D 8-speed",
-    year: "2010",
-    km: "74.200",
-    label: "Verkocht",
-    img: "https://images.unsplash.com/photo-1595787383690-18b606faa4bc?w=700&h=480&fit=crop&auto=format",
-    alt: "Oranje BMW close-up",
   },
 ];
 
@@ -401,33 +375,37 @@ export default function App() {
               </h2>
             </div>
             <p className="text-sm text-muted-foreground max-w-xs" style={{ fontWeight: 300 }}>
-              Huidig aanbod wisselt regelmatig. Neem contact op voor de actuele voorraad of laat ons uw droomauto zoeken.
+              Bekijk ons actuele aanbod. Klik op een auto om de volledige advertentie en alle foto&apos;s op Marktplaats te openen.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {INVENTORY.map((car) => (
-              <div
-                key={car.title}
-                className="group overflow-hidden"
+              <a
+                key={car.id}
+                href={car.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Bekijk ${car.title} op Marktplaats`}
+                className="group overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:border-[#c49a2a]/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c49a2a]"
                 style={{ background: "#141414", border: "1px solid rgba(255,255,255,0.06)" }}
               >
                 <div className="overflow-hidden h-52 relative">
                   <img
                     src={car.img}
-                    alt={car.alt}
+                    alt={car.title}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     style={{ background: "#1a1a1a" }}
                   />
                   <div
                     className="absolute top-3 right-3 text-xs font-semibold px-3 py-1 uppercase tracking-widest"
                     style={{
-                      background: car.label === "Verkocht" ? "rgba(11,11,11,0.85)" : "#c49a2a",
-                      color: car.label === "Verkocht" ? "#888074" : "#0b0b0b",
+                      background: car.price === "Verkocht" ? "rgba(11,11,11,0.85)" : "#c49a2a",
+                      color: car.price === "Verkocht" ? "#f0ece4" : "#0b0b0b",
                       fontFamily: "'Oswald', sans-serif",
                       letterSpacing: "0.1em",
                     }}
                   >
-                    {car.label}
+                    {car.price}
                   </div>
                 </div>
                 <div className="p-5">
@@ -437,12 +415,17 @@ export default function App() {
                   >
                     {car.title}
                   </h3>
-                  <div className="flex gap-6 text-xs" style={{ fontFamily: "'DM Mono', monospace", color: "#888074" }}>
-                    <span>{car.year}</span>
-                    <span>{car.km} km</span>
+                  <div className="flex items-center justify-between gap-4">
+                    <div className="flex gap-6 text-xs" style={{ fontFamily: "'DM Mono', monospace", color: "#888074" }}>
+                      <span>{car.year}</span>
+                      <span>{car.km} km</span>
+                    </div>
+                    <span className="flex items-center gap-1.5 text-xs uppercase tracking-wider transition-colors group-hover:text-[#c49a2a]" style={{ color: "#a89880", fontFamily: "'Oswald', sans-serif" }}>
+                      Bekijk <ExternalLink size={13} />
+                    </span>
                   </div>
                 </div>
-              </div>
+              </a>
             ))}
           </div>
         </div>
