@@ -1,0 +1,10 @@
+{
+  "description": "Showcases Passie Automotive with a sleek one-page design featuring company photos to attract and inform potential customers effectively.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
