@@ -1,3 +1,5 @@
+"use client";
+
 import { useState, useEffect } from "react";
 import { Phone, Mail, MapPin, Clock, ChevronDown, ExternalLink, Menu, X } from "lucide-react";
 import { INVENTORY } from "./inventory";
