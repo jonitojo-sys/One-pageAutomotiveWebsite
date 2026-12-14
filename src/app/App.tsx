@@ -4,36 +4,36 @@ import { INVENTORY } from "./inventory";
 
 const NAV_LINKS = [
   { label: "Over ons", href: "#over-ons" },
-  { label: "Merken", href: "#merken" },
+  { label: "Specialisme", href: "#specialisme" },
   { label: "Werkwijze", href: "#werkwijze" },
   { label: "Aanbod", href: "#aanbod" },
   { label: "Contact", href: "#contact" },
 ];
 
-const BRANDS = [
+const EXPERTISE = [
   {
-    name: "BMW",
-    desc: "Van de tijdloze E30 tot de krachtige M-serie — BMW is onze hartslag.",
-    img: "https://images.unsplash.com/photo-1610479415732-10db2f23cc62?w=800&h=600&fit=crop&auto=format",
-    alt: "Zwarte BMW M3 geparkeerd op straat",
+    name: "Saab-specialist",
+    desc: "Gedegen kennis van Saab, van techniek en onderhoud tot de aandachtspunten van ieder model.",
+    img: INVENTORY[1].img,
+    alt: INVENTORY[1].title,
   },
   {
-    name: "Mercedes",
-    desc: "Klasse en degelijkheid in elke generatie. Youngtimers van de ster.",
-    img: "https://images.unsplash.com/photo-1565298749997-2ffb926f4449?w=800&h=600&fit=crop&auto=format",
-    alt: "Mercedes close-up",
+    name: "BMW & Volvo",
+    desc: "Veel ervaring met BMW en Volvo, opgebouwd vanuit jarenlange interesse en praktijkkennis.",
+    img: INVENTORY[2].img,
+    alt: INVENTORY[2].title,
   },
   {
-    name: "Audi",
-    desc: "Vooruitstrevend design, quattro-grip en rijplezier voor lange afstanden.",
-    img: "https://images.unsplash.com/photo-1690533681357-9f4bf598019a?w=800&h=600&fit=crop&auto=format",
-    alt: "Auto's bij een evenement",
+    name: "Alle merken",
+    desc: "Wij zijn niet merkgebonden. Ook voor een Renault, Peugeot, Volkswagen of ander merk bent u welkom.",
+    img: INVENTORY[6].img,
+    alt: INVENTORY[6].title,
   },
   {
-    name: "Volvo",
-    desc: "Scandinavische degelijkheid, veiligheid en stijl in één pakket.",
-    img: "https://images.unsplash.com/photo-1750670950981-f068553dc21e?w=800&h=600&fit=crop&auto=format",
-    alt: "Luxe auto's geparkeerd met berglandschap",
+    name: "Kennis door kunde",
+    desc: "Iedere occasion wordt met vakkennis beoordeeld, zorgvuldig voorbereid en helder gepresenteerd.",
+    img: INVENTORY[13].img,
+    alt: INVENTORY[13].title,
   },
 ];
 
@@ -50,13 +50,13 @@ const STEPS = [
   },
   {
     num: "03",
-    title: "Revisie",
-    desc: "Geconstateerde gebreken worden vakkundig verholpen — altijd met originele merkonderdelen.",
+    title: "Presentatie",
+    desc: "Iedere auto wordt netjes gepoetst en staat verzorgd en droog opgesteld in onze showroom.",
   },
   {
     num: "04",
-    title: "Proefrit",
-    desc: "Uitgebreide proefrit van ~500 km over meerdere dagen zodat u zeker weet wat u koopt.",
+    title: "Aflevering",
+    desc: "Wij bespreken de aflevering persoonlijk. Garantie is mogelijk via een passend garantiepakket, in overleg per auto.",
   },
 ];
 
@@ -157,22 +157,23 @@ export default function App() {
         <div
           className="absolute inset-0 bg-black"
           style={{
-            backgroundImage: "url('https://images.unsplash.com/photo-1521321989933-6eaf18dfc488?w=1800&h=1200&fit=crop&auto=format')",
+            backgroundImage: `url('${INVENTORY[0].img}')`,
             backgroundSize: "cover",
             backgroundPosition: "center",
-            opacity: 0.4,
+            filter: "brightness(1.16) saturate(1.05)",
+            opacity: 0.58,
           }}
         />
         <div
           className="absolute inset-0"
-          style={{ background: "linear-gradient(to bottom, rgba(11,11,11,0.5) 0%, rgba(11,11,11,0.3) 50%, rgba(11,11,11,0.9) 100%)" }}
+          style={{ background: "linear-gradient(to bottom, rgba(11,11,11,0.58) 0%, rgba(11,11,11,0.36) 50%, rgba(11,11,11,0.92) 100%)" }}
         />
         <div className="relative z-10 max-w-4xl mx-auto px-6">
           <p
             className="text-xs tracking-widest uppercase mb-6"
             style={{ color: "#c49a2a", fontFamily: "'Oswald', sans-serif", letterSpacing: "0.3em" }}
           >
-            Youngtimer Specialist — Zutphen
+            Occasion specialist — Zutphen
           </p>
           <h1
             className="text-6xl md:text-8xl font-bold uppercase leading-none mb-6"
@@ -183,8 +184,8 @@ export default function App() {
             <span style={{ color: "#c49a2a" }}>Elke Auto</span>
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl mx-auto mb-10" style={{ fontWeight: 300 }}>
-            Zorgvuldig geselecteerde youngtimers van BMW, Mercedes, Audi en Volvo.
-            Kwaliteit staat voorop — altijd op afspraak.
+            Zorgvuldig geselecteerde occasions van alle merken. Met extra kennis van Saab,
+            BMW en Volvo — altijd op afspraak.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button
@@ -228,13 +229,13 @@ export default function App() {
               Meer dan<br />een autobedrijf
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-5" style={{ fontWeight: 300 }}>
-              Bij Passie Auto&apos;s draait alles om echte liefde voor het rijden. Vanuit onze vestiging aan de Handelskade 14D in Zutphen selecteren wij met de hand de mooiste youngtimers van BMW, Mercedes, Audi en Volvo.
+              Bij Passie Auto&apos;s draait alles om liefde voor auto&apos;s en persoonlijke service. Vanuit onze vestiging aan de Handelskade 14D in Zutphen selecteren wij zorgvuldig betrouwbare occasions van alle merken.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8" style={{ fontWeight: 300 }}>
-              Elk voertuig wordt grondig technisch nagekeken en indien nodig gerepareerd met uitsluitend originele onderdelen. Wij geloven in transparantie: ANWB keurkoop is bij ons altijd mogelijk.
+              Wij zijn gespecialiseerd in Saab en hebben veel kennis van BMW en Volvo, maar zijn niet merkgebonden. Iedere auto wordt nagekeken, netjes gepoetst en binnen in onze showroom gepresenteerd. Garantie is mogelijk via onze garantiepakketten en wordt per auto in overleg afgestemd. De koffie staat altijd klaar.
             </p>
             <div className="flex gap-10">
-              {[["100%", "Originele onderdelen"], ["500 km", "Uitgebreide proefrit"], ["Op afspraak", "Persoonlijke service"]].map(
+              {[["Kennis", "Door kunde"], ["Binnen", "In de showroom"], ["Garantie", "In overleg"]].map(
                 ([val, label]) => (
                   <div key={label}>
                     <p className="text-2xl font-bold" style={{ color: "#c49a2a", fontFamily: "'Oswald', sans-serif" }}>{val}</p>
@@ -250,34 +251,34 @@ export default function App() {
               style={{ border: "1px solid #c49a2a", opacity: 0.3 }}
             />
             <img
-              src="https://images.unsplash.com/photo-1574023240744-64c47c8c0676?w=900&h=700&fit=crop&auto=format"
-              alt="Rij auto's op het terrein van Passie Auto's"
+              src={INVENTORY[7].img}
+              alt={INVENTORY[7].title}
               className="w-full h-80 md:h-96 object-cover relative z-10"
-              style={{ background: "#141414" }}
+              style={{ background: "#141414", filter: "brightness(1.14) saturate(1.04)" }}
             />
           </div>
         </div>
       </section>
 
-      {/* MERKEN */}
-      <section id="merken" className="py-24 px-6" style={{ background: "#0f0f0f" }}>
+      {/* SPECIALISME */}
+      <section id="specialisme" className="py-24 px-6" style={{ background: "#0f0f0f" }}>
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <p
               className="text-xs tracking-widest uppercase mb-4"
               style={{ color: "#c49a2a", fontFamily: "'Oswald', sans-serif", letterSpacing: "0.3em" }}
             >
-              Onze Merken
+              Onze Expertise
             </p>
             <h2
               className="text-4xl md:text-5xl font-bold uppercase"
               style={{ fontFamily: "'Oswald', sans-serif", color: "#f0ece4" }}
             >
-              Specialisten in<br />Europees Premium
+              Ervaring met elk merk
             </h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px" style={{ background: "rgba(255,255,255,0.07)" }}>
-            {BRANDS.map((b) => (
+            {EXPERTISE.map((b) => (
               <div
                 key={b.name}
                 className="group relative overflow-hidden cursor-default"
@@ -288,9 +289,9 @@ export default function App() {
                     src={b.img}
                     alt={b.alt}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                    style={{ background: "#141414" }}
+                    style={{ background: "#141414", filter: "brightness(1.14) saturate(1.04)" }}
                   />
-                  <div className="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-all duration-300" />
+                  <div className="absolute inset-0 bg-black/25 group-hover:bg-black/10 transition-all duration-300" />
                 </div>
                 <div className="p-6">
                   <h3
@@ -394,7 +395,7 @@ export default function App() {
                     src={car.img}
                     alt={car.title}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    style={{ background: "#1a1a1a" }}
+                    style={{ background: "#1a1a1a", filter: "brightness(1.14) saturate(1.04)" }}
                   />
                   <div
                     className="absolute top-3 right-3 text-xs font-semibold px-3 py-1 uppercase tracking-widest"
@@ -448,14 +449,14 @@ export default function App() {
               Plan een<br />afspraak
             </h2>
             <p className="text-muted-foreground mb-10 leading-relaxed" style={{ fontWeight: 300 }}>
-              Wij zijn uitsluitend geopend op afspraak. Bel of mail ons en wij plannen een moment dat u uitkomt.
+              Wij zijn maandag tot en met zaterdag geopend van 08:00 tot 17:00 uur, uitsluitend op afspraak. Bel of mail ons; de koffie staat klaar.
             </p>
             <div className="flex flex-col gap-6">
               {[
                 { icon: <MapPin size={18} />, text: "Handelskade 14D, Zutphen" },
                 { icon: <Phone size={18} />, text: "0570 238 880" },
                 { icon: <Mail size={18} />, text: "info@passieautos.nl" },
-                { icon: <Clock size={18} />, text: "24 uur geopend" },
+                { icon: <Clock size={18} />, text: "Ma–za 08:00–17:00, uitsluitend op afspraak" },
               ].map(({ icon, text }) => (
                 <div key={text} className="flex items-center gap-4">
                   <div
