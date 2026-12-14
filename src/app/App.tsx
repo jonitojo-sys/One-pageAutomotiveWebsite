@@ -198,7 +198,7 @@ export default function App() {
             className="text-xs tracking-widest uppercase mb-6"
             style={{ color: "#c49a2a", fontFamily: "'Oswald', sans-serif", letterSpacing: "0.3em" }}
           >
-            Youngtimer Specialist — Olst
+            Youngtimer Specialist — Zutphen
           </p>
           <h1
             className="text-6xl md:text-8xl font-bold uppercase leading-none mb-6"
@@ -254,7 +254,7 @@ export default function App() {
               Meer dan<br />een autobedrijf
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-5" style={{ fontWeight: 300 }}>
-              Bij Passie Auto&apos;s draait alles om echte liefde voor het rijden. Gevestigd aan de De Meente 18E in Olst, selecteren wij met de hand de mooiste youngtimers van BMW, Mercedes, Audi en Volvo.
+              Bij Passie Auto&apos;s draait alles om echte liefde voor het rijden. Vanuit onze vestiging aan de Handelskade 14D in Zutphen selecteren wij met de hand de mooiste youngtimers van BMW, Mercedes, Audi en Volvo.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8" style={{ fontWeight: 300 }}>
               Elk voertuig wordt grondig technisch nagekeken en indien nodig gerepareerd met uitsluitend originele onderdelen. Wij geloven in transparantie: ANWB keurkoop is bij ons altijd mogelijk.
@@ -469,7 +469,7 @@ export default function App() {
             </p>
             <div className="flex flex-col gap-6">
               {[
-                { icon: <MapPin size={18} />, text: "De Meente 18e, 8121 EV Olst" },
+                { icon: <MapPin size={18} />, text: "Handelskade 14D, Zutphen" },
                 { icon: <Phone size={18} />, text: "0570 238 880" },
                 { icon: <Mail size={18} />, text: "info@passieautos.nl" },
                 { icon: <Clock size={18} />, text: "24 uur geopend" },
@@ -569,7 +569,7 @@ export default function App() {
         style={{ borderTop: "1px solid rgba(255,255,255,0.07)", background: "#0b0b0b" }}
       >
         <p className="text-xs text-muted-foreground" style={{ fontFamily: "'DM Mono', monospace" }}>
-          © {new Date().getFullYear()} Passie Auto&apos;s — De Meente 18e, 8121 EV Olst — 0570 238 880
+          © {new Date().getFullYear()} Passie Auto&apos;s — Handelskade 14D, Zutphen — 0570 238 880
         </p>
       </footer>
     </div>
