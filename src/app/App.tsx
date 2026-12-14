@@ -30,8 +30,8 @@ const EXPERTISE = [
     alt: INVENTORY[6].title,
   },
   {
-    name: "Kennis door kunde",
-    desc: "Iedere occasion wordt met vakkennis beoordeeld, zorgvuldig voorbereid en helder gepresenteerd.",
+    name: "Passie & kwaliteit",
+    desc: "Begonnen door passie, groeien door kwaliteit. Dat merkt u aan onze aandacht voor iedere auto.",
     img: INVENTORY[13].img,
     alt: INVENTORY[13].title,
   },
@@ -173,7 +173,7 @@ export default function App() {
             className="text-xs tracking-widest uppercase mb-6"
             style={{ color: "#c49a2a", fontFamily: "'Oswald', sans-serif", letterSpacing: "0.3em" }}
           >
-            Occasion specialist — Zutphen
+            Begonnen door passie — groeien door kwaliteit
           </p>
           <h1
             className="text-6xl md:text-8xl font-bold uppercase leading-none mb-6"
@@ -232,10 +232,10 @@ export default function App() {
               Bij Passie Auto&apos;s draait alles om liefde voor auto&apos;s en persoonlijke service. Vanuit onze vestiging aan de Handelskade 14D in Zutphen selecteren wij zorgvuldig betrouwbare occasions van alle merken.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8" style={{ fontWeight: 300 }}>
-              Wij zijn gespecialiseerd in Saab en hebben veel kennis van BMW en Volvo, maar zijn niet merkgebonden. Iedere auto wordt nagekeken, netjes gepoetst en binnen in onze showroom gepresenteerd. Garantie is mogelijk via onze garantiepakketten en wordt per auto in overleg afgestemd. De koffie staat altijd klaar.
+              Wij zijn gespecialiseerd in Saab en hebben veel ervaring met BMW en Volvo, maar zijn niet merkgebonden. Wat begon vanuit een oprechte passie voor auto&apos;s, groeit door de kwaliteit die wij iedere dag willen leveren. Iedere occasion wordt zorgvuldig geselecteerd, nagekeken en netjes gepresenteerd. De koffie staat altijd klaar.
             </p>
             <div className="flex gap-10">
-              {[["Kennis", "Door kunde"], ["Binnen", "In de showroom"], ["Garantie", "In overleg"]].map(
+              {[["Betrouwbaar", "Heldere afspraken"], ["Ervaren", "Persoonlijk advies"], ["Specialist", "Met passie voor auto's"]].map(
                 ([val, label]) => (
                   <div key={label}>
                     <p className="text-2xl font-bold" style={{ color: "#c49a2a", fontFamily: "'Oswald', sans-serif" }}>{val}</p>
