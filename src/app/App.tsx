@@ -94,7 +94,7 @@ export default function App() {
             style={{ fontFamily: "'Oswald', sans-serif", color: "#c49a2a", letterSpacing: "0.15em" }}
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           >
-            Passie Auto&apos;s
+            Passie-automotive
           </span>
 
           {/* Desktop nav */}
@@ -229,7 +229,7 @@ export default function App() {
               Meer dan<br />een autobedrijf
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-5" style={{ fontWeight: 300 }}>
-              Bij Passie Auto&apos;s draait alles om liefde voor auto&apos;s en persoonlijke service. Vanuit onze vestiging aan de Handelskade 14D in Zutphen selecteren wij zorgvuldig betrouwbare occasions van alle merken.
+              Bij Passie-automotive draait alles om liefde voor auto&apos;s en persoonlijke service. Vanuit onze vestiging aan de Handelskade 14D in Zutphen selecteren wij zorgvuldig betrouwbare occasions van alle merken.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8" style={{ fontWeight: 300 }}>
               Wij zijn gespecialiseerd in Saab en hebben veel ervaring met BMW en Volvo, maar zijn niet merkgebonden. Wat begon vanuit een oprechte passie voor auto&apos;s, groeit door de kwaliteit die wij iedere dag willen leveren. Iedere occasion wordt zorgvuldig geselecteerd, nagekeken en netjes gepresenteerd. De koffie staat altijd klaar.
@@ -455,7 +455,7 @@ export default function App() {
               {[
                 { icon: <MapPin size={18} />, text: "Handelskade 14D, Zutphen" },
                 { icon: <Phone size={18} />, text: "0570 238 880" },
-                { icon: <Mail size={18} />, text: "info@passieautos.nl" },
+                { icon: <Mail size={18} />, text: "contact@passie-automotive.nl" },
                 { icon: <Clock size={18} />, text: "Ma–za 08:00–17:00, uitsluitend op afspraak" },
               ].map(({ icon, text }) => (
                 <div key={text} className="flex items-center gap-4">
@@ -553,7 +553,7 @@ export default function App() {
         style={{ borderTop: "1px solid rgba(255,255,255,0.07)", background: "#0b0b0b" }}
       >
         <p className="text-xs text-muted-foreground" style={{ fontFamily: "'DM Mono', monospace" }}>
-          © {new Date().getFullYear()} Passie Auto&apos;s — Handelskade 14D, Zutphen — 0570 238 880
+          © {new Date().getFullYear()} Passie-automotive — Handelskade 14D, Zutphen — 0570 238 880
         </p>
       </footer>
     </div>
