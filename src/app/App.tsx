@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Phone, Mail, MapPin, Clock, ChevronDown, Menu, X } from "lucide-react";
+import buildingImg from "../../imports/image-1.png";
 
 const NAV_LINKS = [
   { label: "Over ons", href: "#over-ons" },
@@ -276,10 +277,10 @@ export default function App() {
               style={{ border: "1px solid #c49a2a", opacity: 0.3 }}
             />
             <img
-              src="https://images.unsplash.com/photo-1755287613894-226f8c91ee47?w=900&h=700&fit=crop&auto=format"
-              alt="Luxe auto interieur dashboard"
+              src={buildingImg}
+              alt="Passie Auto's - De Meente 18, Olst"
               className="w-full h-80 md:h-96 object-cover relative z-10"
-              style={{ background: "#141414" }}
+              style={{ background: "#141414", objectPosition: "center top" }}
             />
           </div>
         </div>
@@ -469,10 +470,10 @@ export default function App() {
             </p>
             <div className="flex flex-col gap-6">
               {[
-                { icon: <MapPin size={18} />, text: "De Meente 18, 8121 EV Olst" },
-                { icon: <Phone size={18} />, text: "(0570) 238 880" },
+                { icon: <MapPin size={18} />, text: "De Meente 18e, 8121 EV Olst" },
+                { icon: <Phone size={18} />, text: "0570 238 880" },
                 { icon: <Mail size={18} />, text: "info@passieautos.nl" },
-                { icon: <Clock size={18} />, text: "Uitsluitend op afspraak" },
+                { icon: <Clock size={18} />, text: "24 uur geopend" },
               ].map(({ icon, text }) => (
                 <div key={text} className="flex items-center gap-4">
                   <div
@@ -569,7 +570,7 @@ export default function App() {
         style={{ borderTop: "1px solid rgba(255,255,255,0.07)", background: "#0b0b0b" }}
       >
         <p className="text-xs text-muted-foreground" style={{ fontFamily: "'DM Mono', monospace" }}>
-          © {new Date().getFullYear()} Passie Auto&apos;s — De Meente 18, 8121 EV Olst — (0570) 238 880
+          © {new Date().getFullYear()} Passie Auto&apos;s — De Meente 18e, 8121 EV Olst — 0570 238 880
         </p>
       </footer>
     </div>
