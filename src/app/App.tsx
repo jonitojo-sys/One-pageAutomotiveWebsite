@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Phone, Mail, MapPin, Clock, ChevronDown, Menu, X } from "lucide-react";
-import buildingImg from "../../imports/image-1.png";
+import buildingImg from "../imports/image-1.png";
 
 const NAV_LINKS = [
   { label: "Over ons", href: "#over-ons" },
